@@ -29,17 +29,6 @@ git push → GitHub Actions → aws s3 sync → S3 static website
 **Hosted on S3:** the live site on the bucket's website endpoint
 ![Website hosted](Capture/Website_hosted.JPG)
 
-## Structure
-
-```
-├── .github/workflows/deploy.yml   # the pipeline
-├── Public/                        # the cat website
-│   ├── index.html
-│   ├── css/styles.css
-│   └── images/
-└── Capture/                       # screenshots
-```
-
 ## Things I learned
 
 - Sandbox credentials are temporary. They change every session, so the secrets need refreshing before the pipeline works again.
