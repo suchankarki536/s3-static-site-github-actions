@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  background: #FFF8EE;
+  color: #2B2118;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+header, main, footer {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header { padding-top: 2.5rem; }
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+  color: #8A4A0F;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  margin: 2.5rem 0 0.75rem;
+}
+
+h3 { font-size: 1.05rem; margin: 0.5rem 0 0.15rem; }
+
+p { max-width: 40rem; margin: 0 0 1rem; }
+
+img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+
+.cats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1.25rem;
+}
+
+figure { margin: 0; }
+figure p { margin: 0; color: #5A4A3C; font-size: 0.97rem; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 2.5rem;
+  border-top: 1px solid #E3D3BE;
+  color: #5A4A3C;
+}
+footer p { margin: 0; }

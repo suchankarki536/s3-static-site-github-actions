@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" rx="16" fill="#FFF4E8"/>
+  <ellipse cx="200" cy="238" rx="150" ry="40" fill="#B8C9E6"/>
+  <path d="M300 218 C 345 218 335 252 280 250" fill="none" stroke="#6B6F7A" stroke-width="20" stroke-linecap="round"/>
+  <ellipse cx="200" cy="200" rx="110" ry="55" fill="#6B6F7A"/>
+  <path d="M170 152 L175 176 M200 148 L203 173 M230 150 L232 174" stroke="#50535C" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <polygon points="96,178 100,148 122,166" fill="#8A8F9B"/>
+  <polygon points="160,178 156,148 134,166" fill="#8A8F9B"/>
+  <circle cx="128" cy="202" r="38" fill="#8A8F9B"/>
+  <path d="M110 200 Q118 208 126 200 M132 200 Q140 208 148 200" stroke="#1E2A22" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <polygon points="124,214 132,214 128,219" fill="#E58A8A"/>
+  <text x="178" y="140" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5C6B7A">z</text>
+  <text x="198" y="116" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#5C6B7A">z</text>
+  <text x="224" y="88" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C6B7A">z</text>
+</svg>
